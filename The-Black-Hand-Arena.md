@@ -1,0 +1,3 @@
+# The Black Hand Arena
+
+The land loving pirates are opening their doors to prospects and initiates who believe themselves worthy of the challenge.  The Black Hand Arena isn't for the faint of heart.  It will test your metal with four grueling challenges where you will fight to the death against beast of various strengths.  But before you can do that, you will need to perform tasks for Officers in the different areas of the Arena.  These may be even more daunting then the battle that lays before in the arena.  The stories tell that members of the Black Hand have daily rewards offered to those who have completed the challenges to become a member.   
