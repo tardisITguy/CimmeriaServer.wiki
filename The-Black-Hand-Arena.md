@@ -4,7 +4,7 @@ The land loving pirates are opening their doors to prospects and initiates who b
 
 **Guss ** will reset your rank for you if it was changed.  He can also help you get a new key if you loose yours, but keep in mind it comes at a heavy price.
 
-**Splitskin ** will start you out by sending you to the folks you'll need to prove your worthiness to.  He also grants you access to the arena itself where you will need to prove your metal.
+**Splitskin **will start you out by sending you to the folks you'll need to prove your worthiness to.  He also grants you access to the arena itself where you will need to prove your metal.
 
 **Borand ** is in charge of the workshop where all the weapons, ammo, and armor are made.  He'll have a few quests for you to complete to prove your worth as a Black Hand member.  Once a member he also has a few rewards every 3 days that are randomly chosen by him.
 
