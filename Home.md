@@ -13,4 +13,6 @@ Some of the best quests are going to be the first ones you get at the Cimmeria h
 
 For those of you under level 60 there's a great number of small quests you can venture out on along the river running east to west.  You'll need to get up in levels, but before you reach level 60, you'll want to visit the [Black Hand Arena](https://github.com/tardisITguy/CimmeriaServer/wiki/The-Black-Hand-Arena), they don't take initiates level 60+.  The [North Hub](https://github.com/tardisITguy/CimmeriaServer/wiki/North-Hub) is also another place to get some good experience and a number of tools as well.  There's also a number of quests at the [Oasis Hub](https://github.com/tardisITuy/CimmeriaServer/wiki/Oasis-Hub) that will help you level from 0-120.  
 
+Each of the various mods we have in Cimmeria have training camps to help you learn how the mod works.  The [AoC Training Camp](https://github.com/tardisITguy/CimmeriaServer/wiki/AoC-Training-Camp) is one such camp.  
+
 Well my dirty little exiles, good luck, have fun and be safe.
